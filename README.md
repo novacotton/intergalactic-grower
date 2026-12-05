@@ -7,7 +7,12 @@ You play as **Nova**, an astronaut grower stranded on an alien planet. You dig d
 > The game's source is private while it's in development. This repo shows the project and how it's made.
 
 ## Screenshots
-_Coming soon._
+> **Early beta.** These are from a work-in-progress build. The art, UI and text are still changing and aren't final.
+
+![Inside the home dome](screenshots/dome.png)
+![The Collateral Plains, outside the dome](screenshots/surface.png)
+![Digging in the mine](screenshots/mine.png)
+![A dungeon level](screenshots/dungeon.png)
 
 ## Features (in progress)
 - Digging and mining with a drill and an axe
